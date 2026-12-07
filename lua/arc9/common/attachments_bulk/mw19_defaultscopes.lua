@@ -88,7 +88,7 @@ ATT.RTScopeSubmatIndex = 1
 ATT.RTScopeMagnification = 6
 ATT.ScopeScreenRatio = 675/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/ax50_crosshair")
-ATT.RTScopeReticleScale = 1
+ATT.RTScopeReticleScale = 1.15
 ATT.RTScopeShadowIntensity = 7.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
@@ -187,11 +187,11 @@ ATT.CustomPros = {
 }
 
 ATT.RTScope = true
-ATT.RTScopeSubmatIndex = 1
+ATT.RTScopeSubmatIndex = 2 --1
 ATT.RTScopeMagnification = 4.5
 ATT.ScopeScreenRatio = 800/1080
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/rytec_crosshair.png", "mips")
-ATT.RTScopeReticleScale = 0.8
+ATT.RTScopeReticleScale = 0.9
 ATT.RTScopeShadowIntensity = 7.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
@@ -277,7 +277,7 @@ ATT.CustomPros = {
 ATT.Sights = {
     {
         Pos = Vector(-0.01, 5.5, -1.085),
-        Ang = Angle(0, 0, 0.5),
+        Ang = Angle(0, 0, 0),
         ViewModelFOV = 46,
         Magnification = 1.25,
         IgnoreExtra = true
@@ -286,6 +286,7 @@ ATT.Sights = {
 
 ATT.RTScope = true
 ATT.RTScopeSubmatIndex = 2
+ATT.RTScopeMagnification = 3.5
 ATT.RTScopeFOV = 46 / 3.5
 ATT.RTScopeRes = 512
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/m32_crosshair.png", "mips smooth")
@@ -293,6 +294,7 @@ ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 7.5
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
+ATT.RTScopeNew_ShadowScale = 0.8 -- shadows scale, make it be slightly visible on edges
 
 if !warzonestats then -- Regular Stats
 	
@@ -348,7 +350,7 @@ ATT.RTScopeSubmatIndex = 1
 ATT.RTScopeFOV = 36 / 3
 ATT.RTScopeRes = 1024
 ATT.RTScopeReticle = Material("hud/arc9_cod2019/overlays/mk4_crosshair.png", "mips")
-ATT.RTScopeReticleScale = 1.0
+ATT.RTScopeReticleScale = 1
 ATT.RTScopeShadowIntensity = 1
 ATT.RTScopeNoPP = false
 ATT.RTScopeColorable = false
